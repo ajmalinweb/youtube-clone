@@ -5,43 +5,10 @@
   row-gap: 30px;
 }
 
-
-
-@media (width <=768px) {
-  .video-grid {
-    grid-template-columns: 1fr;
-  }
-
-  nav {
-    display: none;
-  }
-
-  body {
-    padding-left: 20px;
-    padding-right: 20px;
-  }
+.video-card-link {
+  text-decoration: none;
+  color: inherit;
 }
-
-@media (width >=768px) and (width <=1200px) {
-  .video-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
-
-@media (width > 1200px) and (width <=1800px) {
-  .video-grid {
-    grid-template-columns: 1fr 1fr 1fr;
-  }
-}
-
-
-@media (width > 1800px) {
-  .video-grid {
-    grid-template-columns: 1fr 1fr 1fr 1fr;
-  }
-}
-
 
 .thumbnail-container {
   position: relative;
@@ -105,4 +72,121 @@
   font-size: 26px;
   padding: 6px;
   border-radius: 50%;
+}
+
+@media (max-width: 768px) {
+  .video-grid {
+    grid-template-columns: 1fr;
+    row-gap: 16px;
+  }
+
+  .yt-logo {
+    width: 116px;
+  }
+
+  nav,
+  .menu,
+  .search-area,
+  .profile-section,
+  .voice-search {
+    display: none;
+  }
+
+  .search-btn {
+    border: none;
+    border-radius: 50%;
+    padding: 12px;
+    background-color: transparent;
+  }
+
+  .middle-section {
+    flex: 0;
+  }
+
+  body {
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+  }
+
+  .thumbnail {
+    border-radius: 0;
+  }
+
+  .header {
+    position: static;
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    z-index: 100;
+  }
+
+  /*-------*/
+
+  .video-details {
+    padding-top: 4px;
+  }
+
+  .name-view-date {
+    display: flex;
+  }
+
+  .channel-name::after {
+    content: "\00A0 \00B7 \00A0";
+    visibility: visible;
+  }
+  .channel-pfp {
+    margin-left: 6px;
+    width: 34px;
+    border-radius: 18px;
+  }
+  
+  .video-info {
+    margin-left: 0.6em;
+  }
+  
+  .title {
+    font-size: 0.9em;
+  }
+  
+  .channel-name,
+  .views-and-date {
+    font-size: 0.75em;
+  }
+  
+  .video-menu-btn {
+    font-size: 1.4em;
+  }
+}
+
+
+
+
+
+/*---------------------------------------*/
+
+
+
+
+
+
+@media (width >=768px) and (width <=1200px) {
+  .video-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+
+@media (width > 1200px) and (width <=1920px) {
+  .video-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+
+@media (width > 1920px) {
+  .video-grid {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
 }
