@@ -1,9 +1,18 @@
 body {
   font-family: Roboto, Arial;
   margin: 0;
+}
+
+main {
+  padding-left: 90px;
+  padding-top: 80px;
+  padding-right: 30px;    
+}
+
+.main-align {
   padding-left: 260px;
   padding-top: 80px;
-  padding-right: 30px;
+  padding-right: 30px;  
 }
 
 p {

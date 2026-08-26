@@ -136,12 +136,15 @@ hr {
 
 .menu-btn-inactive .icon-span {
   font-size: 10px;
-  padding-top:8px ;
+  padding-top: 8px;
 }
 
 .menu-btn-inactive .icon-container:hover {
   background-color: rgb(230, 230, 230);
 }
+
+
+
 
 /* 
 .sidebar {

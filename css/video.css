@@ -66,6 +66,7 @@
   /* 14*/
   color: rgb(127, 127, 127);
 }
+
 .channel-name:hover {
   color: black;
 }
@@ -83,6 +84,16 @@
 }
 
 @media (max-width: 768px) {
+  main {
+    padding-left: 0;
+    padding-top: 0;
+    padding-right: 0;
+  }
+
+  .header {
+    padding: 0;
+  }
+
   .video-grid {
     grid-template-columns: 1fr;
     row-gap: 16px;
@@ -92,15 +103,19 @@
     width: 116px;
   }
 
-  nav,
-  .menu,
-  .search-area,
+  .sidebar,
+  .menu-btn,
+  .search-input,
   .profile-section,
   .voice-search {
     display: none;
   }
 
-  .search-btn {
+  .search-area {
+    padding: 0;
+  }
+
+  .search-svg {
     border: none;
     border-radius: 50%;
     padding: 12px;
@@ -109,12 +124,6 @@
 
   .middle-section {
     flex: 0;
-  }
-
-  body {
-    padding-left: 0;
-    padding-right: 0;
-    padding-top: 0;
   }
 
   .thumbnail {
@@ -144,25 +153,26 @@
     content: "\00A0 \00B7 \00A0";
     visibility: visible;
   }
+
   .channel-pfp {
     margin-left: 6px;
     width: 34px;
     border-radius: 18px;
   }
-  
+
   .video-info {
     margin-left: 0.6em;
   }
-  
+
   .title {
     font-size: 0.9em;
   }
-  
+
   .channel-name,
   .views-and-date {
     font-size: 0.75em;
   }
-  
+
   .video-menu-btn {
     font-size: 1.4em;
   }

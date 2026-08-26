@@ -69,7 +69,9 @@ document.addEventListener('click', (event) => {
 
 const menuBtn = document.querySelector('.menu-btn');
 const sidebarMenu = document.querySelector('.sidebar');
+const mainAlign = document.querySelector('main');
 menuBtn.addEventListener('click', () => {
     sidebarMenu.classList.toggle('menu-btn-inactive');
+    mainAlign.classList.toggle('main-align');
 });
 
