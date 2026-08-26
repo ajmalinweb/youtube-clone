@@ -1,11 +1,15 @@
 body {
   font-family: Roboto, Arial;
   margin: 0;
-  padding-left: 96px;
+  padding-left: 260px;
   padding-top: 80px;
   padding-right: 30px;
 }
 
 p {
   margin: 0;
+}
+.style-btn {
+  border: none;
+  background-color: inherit;
 }

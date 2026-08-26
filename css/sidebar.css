@@ -1,4 +1,150 @@
 .sidebar {
+  position: fixed;
+  left: 0;
+  top: 60px;
+  height: 100vh;
+  overflow-y: auto;
+  width: 240px;
+  background-color: #ffffff;
+  padding: 12px 12px 12px 0;
+  overflow-y: auto;
+  box-sizing: border-box;
+  z-index: 100;
+  scrollbar-width: none;
+}
+
+.sidebar:hover {
+  scrollbar-width: thin;
+}
+
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.sidebar .icon-hide {
+  display: none;
+}
+
+.menu-btn-inactive .icon-hide {
+  display: flex;
+}
+
+.menu-btn-inactive .hidden-sections {
+  display: none;
+}
+
+.icon-container {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding-block: 8px 8px;
+  margin-inline: 12px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #0f0f0f;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.icon-container:hover {
+  background-color: #f2f2f2;
+}
+
+.icon-container.active {
+  background-color: #f2f2f2;
+  font-weight: 500;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  padding-left: 12px;
+  flex-shrink: 0;
+  fill: currentColor;
+}
+
+.icon-span {
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.no-icon {
+  display: none;
+}
+
+hr {
+  width: 100%;
+  margin-bottom: 0;
+}
+
+.title span {
+  font-size: 16px;
+  margin-left: -10px;
+}
+
+.subscriptions div,
+.you div,
+.explore div {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 8px;
+  padding-inline: 20px;
+}
+
+.the-end {
+  height: 150px;
+  padding-left: 10px;
+
+  p {
+    padding-block: 5px;
+  }
+}
+
+.menu-btn-inactive {
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  padding: 0;
+  left: 0;
+  top: 60px;
+  bottom: 0;
+  width: 70px;
+  background-color: white;
+}
+
+.menu-btn-inactive .icon-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  gap: 0;
+  padding-block: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.menu-btn-inactive .icon {
+  padding: 0;
+}
+
+.menu-btn-inactive .icon-span {
+  font-size: 10px;
+  padding-top:8px ;
+}
+
+.menu-btn-inactive .icon-container:hover {
+  background-color: rgb(230, 230, 230);
+}
+
+/* 
+.sidebar {
  display: flex;
  flex-direction: column;
  position: fixed;
@@ -14,6 +160,8 @@
   flex-direction: column;
   align-items: center;
   padding-block: 16px;
+  border-radius: 10px;
+  cursor: pointer;
 }
 
 .icon-span {
@@ -22,5 +170,6 @@
 }
 
 .icon-container:hover {
-  background-color: rgb(229, 229, 229);
+  background-color: rgb(230, 230, 230);
 }
+*/

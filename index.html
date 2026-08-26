@@ -20,7 +20,7 @@
     href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
     rel="stylesheet">
 
-
+  <link rel="stylesheet" href="css/dropdown.css">
   <link rel="stylesheet" href="css/general.css">
   <link rel="stylesheet" href="css/header.css">
   <link rel="stylesheet" href="css/sidebar.css">
@@ -28,127 +28,372 @@
 </head>
 
 <body>
-  <div class="container">
-    <header>
-      <div class="header">
-        <div class="logo-section">
-          <div>
-            <svg class="menu" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-              fill="currentColor">
-              <path
-                d="M20 5H4a1 1 0 000 2h16a1 1 0 100-2Zm0 6H4a1 1 0 000 2h16a1 1 0 000-2Zm0 6H4a1 1 0 000 2h16a1 1 0 000-2Z" />
-            </svg>
-          </div>
-          <div>
-            <img class="yt-logo" src="resources/yt_logo_blk.png" alt="">
-          </div>
-        </div>
-        <div class="middle-section">
-          <div class="search-area">
-            <input class="search-input" type="text" placeholder="Search">
-          </div>
-          <div>
-            <svg class="search-btn" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-              fill="currentColor">
-              <path
-                d="M11 2a9 9 0 105.641 16.01.966.966 0 00.152.197l3.5 3.5a1 1 0 101.414-1.414l-3.5-3.5a1 1 0 00-.197-.153A8.96 8.96 0 0020 11a9 9 0 00-9-9Zm0 2a7 7 0 110 14 7 7 0 010-14Z" />
-            </svg>
-          </div>
-          <div>
-            <svg class="voice-search" xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24">
-              <path
-                d="M18.063 14.5a1 1 0 111.73 1A8.998 8.998 0 0113 19.942V22a1 1 0 11-2 0v-2.058A8.999 8.999 0 014.206 15.5l.866-.5.865-.5a7.002 7.002 0 0012.125 0ZM12 1a5 5 0 015 5v5a5 5 0 01-10 0V6a5 5 0 015-5ZM4.572 14.134a1 1 0 011.365.366l-1.731 1a1 1 0 01.366-1.366ZM12 3a3 3 0 00-3 3v5a3 3 0 106 0V6a3 3 0 00-3-3Z">
-              </path>
-            </svg>
-          </div>
-        </div>
-        <div class="profile-section">
-          <div class="create-btn">
-            <img class="plus-svg" src="resources/plus.svg" alt="">
-            <span class="span-create">Create</span>
-          </div>
-          <div>
-            <svg class="notification" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-              fill="currentColor">
-              <path
-                d="M16 19a4 4 0 11-8 0H4.765C3.21 19 2.25 17.304 3.05 15.97l1.806-3.01A1 1 0 005 12.446V8a7 7 0 0114 0v4.446c0 .181.05.36.142.515l1.807 3.01c.8 1.333-.161 3.029-1.716 3.029H16ZM12 3a5 5 0 00-5 5v4.446a3 3 0 01-.428 1.543L4.765 17h14.468l-1.805-3.01A3 3 0 0117 12.445V8a5 5 0 00-5-5Zm-2 16a2 2 0 104 0h-4Z" />
-            </svg>
-          </div>
-          <div>
-            <img class="profile" src="resources/profile.png" alt="">
-          </div>
-        </div>
-      </div>
-    </header>
-    <nav>
-      <div class="sidebar">
-        <div class="icon-container">
-          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-            fill="currentColor">
-            <path
-              d="m11.485 2.143-8 4.8-2 1.2a1 1 0 001.03 1.714L3 9.567V20a2 2 0 002 2h5v-8h4v8h5a2 2 0 002-2V9.567l.485.29a1 1 0 001.03-1.714l-2-1.2-8-4.8a1 1 0 00-1.03 0Z" />
-          </svg>
-          <span class="icon-span">Home</span>
-        </div>
-        <div class="icon-container">
-          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-            fill="currentColor">
-            <path
-              d="m13.467 1.19-8 4.7a5 5 0 00-.255 8.46 5 5 0 005.32 8.462l8-4.7a5 5 0 00.258-8.462 5 5 0 001.641-6.464l-.12-.217a5 5 0 00-6.844-1.78m5.12 2.79a2.999 2.999 0 01-1.067 4.107l-1.327.78a1 1 0 00.096 1.775l.943.423a3 3 0 01.288 5.323l-8 4.7a3 3 0 01-3.039-5.173l1.327-.78a1 1 0 00-.097-1.775l-.942-.423a3 3 0 01-.288-5.323l8-4.7a3 3 0 014.106 1.066ZM15 12l-5-3v6l5-3Z" />
-          </svg>
-          <span class="icon-span">Shorts</span>
-        </div>
-        <div class="icon-container">
-          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-            fill="currentColor">
-            <path
-              d="M18 1H6a2 2 0 00-2 2h16a2 2 0 00-2-2Zm3 4H3a2 2 0 00-2 2v13a2 2 0 002 2h18a2 2 0 002-2V7a2 2 0 00-2-2ZM3 20V7h18v13H3Zm13-6.5L10 10v7l6-3.5Z" />
-          </svg>
-          <span class="icon-span">Subscriptions</span>
-        </div>
-        <div class="icon-container">
-          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-            fill="currentColor">
+  <header class="header">
+
+    <div class="logo-section">
+      <button class="menu-btn style-btn" type="button" aria-label="Open navigation menu">
+        <svg class="menu" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+          fill="currentColor" aria-hidden="true">
+          <path
+            d="M20 5H4a1 1 0 000 2h16a1 1 0 100-2Zm0 6H4a1 1 0 000 2h16a1 1 0 000-2Zm0 6H4a1 1 0 000 2h16a1 1 0 000-2Z" />
+        </svg>
+      </button>
+
+      <a href="index.html" aria-label="YouTube Home">
+        <img class="yt-logo" src="resources/yt_logo_blk.png" alt="YouTube Home">
+      </a>
+    </div>
+
+    <search class="middle-section">
+
+      <form action="/search" method="GET" class="search-area" role="search">
+        <input class="search-input" type="search" name="q" placeholder="Search" aria-label="Search">
+      </form>
+
+      <button class="search-btn style-btn" type="submit" aria-label="Search">
+        <svg class="search-svg" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+          fill="currentColor" aria-hidden="true">
+          <path
+            d="M11 2a9 9 0 105.641 16.01.966.966 0 00.152.197l3.5 3.5a1 1 0 101.414-1.414l-3.5-3.5a1 1 0 00-.197-.153A8.96 8.96 0 0020 11a9 9 0 00-9-9Zm0 2a7 7 0 110 14 7 7 0 010-14Z" />
+        </svg>
+      </button>
+
+      <button class="voice-search-btn style-btn" type="button" aria-label="Search with your voice">
+        <svg class="voice-search" xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"
+          aria-hidden="true">
+          <path
+            d="M18.063 14.5a1 1 0 111.73 1A8.998 8.998 0 0113 19.942V22a1 1 0 11-2 0v-2.058A8.999 8.999 0 014.206 15.5l.866-.5.865-.5a7.002 7.002 0 0012.125 0ZM12 1a5 5 0 015 5v5a5 5 0 01-10 0V6a5 5 0 015-5ZM4.572 14.134a1 1 0 011.365.366l-1.731 1a1 1 0 01.366-1.366ZM12 3a3 3 0 00-3 3v5a3 3 0 106 0V6a3 3 0 00-3-3Z" />
+        </svg>
+      </button>
+    </search>
+
+    <div class="profile-section">
+
+      <button class="create-btn style-btn" id="js-create-btn" type="button">
+        <img class="plus-svg" src="resources/plus.svg" alt="" aria-hidden="true">
+        <span class="span-create">Create</span>
+      </button>
+
+      <button class="notification-btn style-btn" type="button" aria-label="Notifications">
+        <svg class="notification" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+          fill="currentColor" aria-hidden="true">
+          <path
+            d="M16 19a4 4 0 11-8 0H4.765C3.21 19 2.25 17.304 3.05 15.97l1.806-3.01A1 1 0 005 12.446V8a7 7 0 0114 0v4.446c0 .181.05.36.142.515l1.807 3.01c.8 1.333-.161 3.029-1.716 3.029H16ZM12 3a5 5 0 00-5 5v4.446a3 3 0 01-.428 1.543L4.765 17h14.468l-1.805-3.01A3 3 0 0117 12.445V8a5 5 0 00-5-5Zm-2 16a2 2 0 104 0h-4Z" />
+        </svg>
+      </button>
+
+      <button class="profile-btn style-btn" type="button" aria-label="Account menu" aria-haspopup="menu">
+        <img class="profile" src="resources/profile.png" alt="User profile photo">
+      </button>
+    </div>
+
+  </header>
+
+
+  <!---------------------------------------------------------------------
+  ----------------------------------------------------------------->
+
+  <nav class="sidebar menu-btn-inactive">
+    <div class="sidebar-menu">
+
+      <a href="/" class="icon-container active" aria-current="page">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="m11.485 2.143-8 4.8-2 1.2a1 1 0 001.03 1.714L3 9.567V20a2 2 0 002 2h5v-8h4v8h5a2 2 0 002-2V9.567l.485.29a1 1 0 001.03-1.714l-2-1.2-8-4.8a1 1 0 00-1.03 0Z" />
+        </svg>
+        <span class="icon-span">Home</span>
+      </a>
+
+      <a href="/shorts" class="icon-container">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="m13.467 1.19-8 4.7a5 5 0 00-.255 8.46 5 5 0 005.32 8.462l8-4.7a5 5 0 00.258-8.462 5 5 0 001.641-6.464l-.12-.217a5 5 0 00-6.844-1.78m5.12 2.79a2.999 2.999 0 01-1.067 4.107l-1.327.78a1 1 0 00.096 1.775l.943.423a3 3 0 01.288 5.323l-8 4.7a3 3 0 01-3.039-5.173l1.327-.78a1 1 0 00-.097-1.775l-.942-.423a3 3 0 01-.288-5.323l8-4.7a3 3 0 014.106 1.066ZM15 12l-5-3v6l5-3Z" />
+        </svg>
+        <span class="icon-span">Shorts</span>
+      </a>
+
+      <a href="/shorts" class="icon-container">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M18 1H6a2 2 0 00-2 2h16a2 2 0 00-2-2Zm3 4H3a2 2 0 00-2 2v13a2 2 0 002 2h18a2 2 0 002-2V7a2 2 0 00-2-2ZM3 20V7h18v13H3Zm13-6.5L10 10v7l6-3.5Z" />
+        </svg>
+        <span class="icon-span">Subscriptions</span>
+      </a>
+
+      <a href="/feed/you" class="icon-container icon-hide" id="js-icon-container">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
             <path
               d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm0 2a9 9 0 016.447 15.276 7 7 0 00-12.895 0A9 9 0 0112 3Zm0 2a4 4 0 100 8 4 4 0 000-8Zm0 2a2 2 0 110 4 2 2 0 010-4Zm-.1 9.001L11.899 16a5 5 0 014.904 3.61A8.96 8.96 0 0112 21a8.96 8.96 0 01-4.804-1.391 5 5 0 014.704-3.608Z" />
           </svg>
           <span class="icon-span">You</span>
+      </a>
+
+      <!-- USE THIS AFTER SUBSCRIBE FUNCTIONALLITY ADDED
+              <hr>
+              <section class="subscriptions">
+                <h2 class="title">
+                  <a href="/subscriptions" class="icon-container">
+                    <div>
+                      <svg class="icon " viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                          d="M18 1H6a2 2 0 00-2 2h16a2 2 0 00-2-2Zm3 4H3a2 2 0 00-2 2v13a2 2 0 002 2h18a2 2 0 002-2V7a2 2 0 00-2-2ZM3 20V7h18v13H3Zm13-6.5L10 10v7l6-3.5Z" />
+                      </svg>
+                      <span class="icon-span">Subscriptions</span>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                          d="M8.793 5.293a1 1 0 000 1.414L14.086 12l-5.293 5.293a1 1 0 101.414 1.414L16.914 12l-6.707-6.707a1 1 0 00-1.414 0Z" />
+                      </svg>
+                    </div>
+                  </a>
+                </h2>
+              </section>
+            -->
+      <hr class="hidden-sections">
+
+      <section class="you hidden-sections">
+        <h2 class="title">
+          <a href="/feed/you" class="icon-container">
+            <div>
+              <span class="icon-span">You</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M8.793 5.293a1 1 0 000 1.414L14.086 12l-5.293 5.293a1 1 0 101.414 1.414L16.914 12l-6.707-6.707a1 1 0 00-1.414 0Z" />
+              </svg>
+            </div>
+          </a>
+        </h2>
+
+        <a href="/subscriptions" class="icon-container">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+            fill="currentColor">
+            <path
+              d="M20 2H4a2 2 0 00-2 2v16a2 2 0 002 2h16a2 2 0 002-2V4a2 2 0 00-2-2ZM4 20V4h16v16h-1.293a7 7 0 00-13.414 0H4Zm8-14a4 4 0 100 8 4 4 0 000-8Zm0 2a2 2 0 110 4 2 2 0 010-4Zm-.1 9.001h-.002A5 5 0 0116.581 20H7.417a5 5 0 014.483-2.999Z" />
+          </svg>
+          <span class="icon-span">Your channel</span>
+        </a>
+
+        <a href="/subscriptions" class="icon-container">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+            fill="currentColor">
+            <path
+              d="M8.76 1.487a11 11 0 11-7.54 12.706 1 1 0 011.96-.4 9 9 0 0014.254 5.38A9 9 0 0016.79 4.38 9 9 0 004.518 7H7a1 1 0 010 2H1V3a1 1 0 012 0v2.678a11 11 0 015.76-4.192ZM12 6a1 1 0 00-1 1v5.58l.504.288 3.5 2a1 1 0 10.992-1.736L13 11.42V7a1 1 0 00-1-1Z" />
+          </svg>
+          <span class="icon-span">History</span>
+        </a>
+
+        <a href="/subscriptions" class="icon-container">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+            fill="currentColor">
+            <path
+              d="M16 15.395a.5.5 0 01.762-.426L22.5 18.5l-5.738 3.531a.5.5 0 01-.762-.425v-6.212ZM14 19H4a1 1 0 110-2h10v2Zm6-8a1 1 0 110 2H4a1 1 0 110-2h16Zm0-6a1 1 0 110 2H4a1 1 0 010-2h16Z" />
+          </svg>
+          <span class="icon-span">Playlist</span>
+        </a>
+
+        <a href="/subscriptions" class="icon-container">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+            fill="currentColor">
+            <path
+              d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm0 2a9 9 0 110 18.001A9 9 0 0112 3Zm0 3a1 1 0 00-1 1v5.565l.485.292 3.33 2a1 1 0 001.03-1.714L13 11.435V7a1 1 0 00-1-1Z" />
+          </svg>
+          <span class="icon-span">Watch later</span>
+        </a>
+
+
+        <a href="/subscriptions" class="icon-container">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+            fill="currentColor">
+            <path
+              d="M9.221 1.795a1 1 0 011.109-.656l1.04.173a4 4 0 013.252 4.784L14 9h4.061a3.664 3.664 0 013.576 2.868A3.68 3.68 0 0121 14.85l.02.087A3.815 3.815 0 0120 18.5v.043l-.01.227a2.82 2.82 0 01-.135.663l-.106.282A3.754 3.754 0 0116.295 22h-3.606l-.392-.007a12.002 12.002 0 01-5.223-1.388l-.343-.189-.27-.154a2.005 2.005 0 00-.863-.26l-.13-.004H3.5a1.5 1.5 0 01-1.5-1.5V12.5A1.5 1.5 0 013.5 11h1.79l.157-.013a1 1 0 00.724-.512l.063-.145 2.987-8.535Zm-1.1 9.196A3 3 0 015.29 13H4v4.998h1.468a4 4 0 011.986.528l.27.155.285.157A10 10 0 0012.69 20h3.606c.754 0 1.424-.483 1.663-1.2l.03-.126a.819.819 0 00.012-.131v-.872l.587-.586c.388-.388.577-.927.523-1.465l-.038-.23-.02-.087-.21-.9.55-.744A1.663 1.663 0 0018.061 11H14a2.002 2.002 0 01-1.956-2.418l.623-2.904a2 2 0 00-1.626-2.392l-.21-.035-2.71 7.741Z" />
+          </svg>
+          <span class="icon-span">Liked videos</span>
+        </a>
+
+        <a href="/subscriptions" class="icon-container">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+            fill="currentColor">
+            <path
+              d="M12 2a1 1 0 00-1 1v11.586l-4.293-4.293a1 1 0 10-1.414 1.414L12 18.414l6.707-6.707a1 1 0 10-1.414-1.414L13 14.586V3a1 1 0 00-1-1Zm7 18H5a1 1 0 000 2h14a1 1 0 000-2Z" />
+          </svg>
+          <span class="icon-span">Downloads</span>
+        </a>
+
+        <a href="/subscriptions" class="icon-container">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+            fill="currentColor">
+            <path
+              d="M18.707 8.793a1 1 0 00-1.414 0L12 14.086 6.707 8.793a1 1 0 10-1.414 1.414L12 16.914l6.707-6.707a1 1 0 000-1.414Z" />
+          </svg>
+
+          <span class="icon-span">Show more</span>
+        </a>
+      </section>
+
+      <hr class="hidden-sections">
+
+      <section class="explore hidden-sections">
+        <h2 class="title">
+          <a href="/feed/you" class="icon-container">
+            <div>
+              <span class="icon-span">Explore</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M8.793 5.293a1 1 0 000 1.414L14.086 12l-5.293 5.293a1 1 0 101.414 1.414L16.914 12l-6.707-6.707a1 1 0 00-1.414 0Z" />
+              </svg>
+            </div>
+          </a>
+        </h2>
+
+        <a href="/subscriptions" class="icon-container">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+            fill="currentColor">
+            <path
+              d="M16 6h4a2 2 0 012 2v10a4 4 0 01-4 4H6a4 4 0 01-4-4V8a2 2 0 012-2h4V4.344l.005-.048C8.195 2.32 10.039 1 12 1c1.96 0 3.805 1.32 3.995 3.296l.005.048V6Zm-6 0h4V4.447C13.906 3.732 13.149 3 12 3s-1.906.732-2 1.447V6ZM4 18a2 2 0 002 2h12a2 2 0 002-2V8H4v10Zm11-9a1 1 0 00-1 1v.553c-.094.715-.851 1.447-2 1.447s-1.906-.732-2-1.447V10a1 1 0 00-2 0v.656l.005.048C8.195 12.68 10.04 14 12 14c1.961 0 3.805-1.32 3.995-3.296l.005-.048V10a1 1 0 00-1-1Z" />
+          </svg>
+          <span class="icon-span">Show more</span>
+
+        </a>
+
+        <a href="/subscriptions" class="icon-container">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+            fill="currentColor">
+            <path
+              d="M11 2.766v10.99a4.5 4.5 0 101.994 3.976L13 17.5V9.2l5.485 3.292A1 1 0 0020 11.634V6.966a1 1 0 00-.485-.857l-7-4.2A1 1 0 0011 2.766Zm2 4.102V4.533l5 3v2.335l-5-3ZM8.5 15a2.5 2.5 0 110 5.001A2.5 2.5 0 018.5 15Z" />
+          </svg>
+          <span class="icon-span">Show more</span>
+        </a>
+
+        <a href="/subscriptions" class="icon-container">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+            fill="currentColor">
+            <path
+              d="M20 3H4a3 3 0 00-2.587 1.485l-.001.003-.01.015-.072.133-.037.077a3.046 3.046 0 00-.264.869l-.002.011-.011.1-.005.063-.005.06A3.004 3.004 0 001 6v12a3 3 0 003 3h16a3 3 0 003-3V6a3 3 0 00-3-3ZM4 5h1.986l2 2-2 2H3v-.686L4.313 7 3.04 5.725A1 1 0 014 5Zm13.315 2-2-2h3.67l2 2-2 2h-3.67l2-2Zm-6.5 0L8.814 5h3.672l2 2-2 2H8.815l2-2ZM3 18v-7h18v7a1 1 0 01-1 1H4a1 1 0 01-1-1Z" />
+          </svg>
+          <span class="icon-span">Show more</span>
+        </a>
+
+        <a href="/subscriptions" class="icon-container">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+            fill="currentColor">
+            <path
+              d="M18.707 8.793a1 1 0 00-1.414 0L12 14.086 6.707 8.793a1 1 0 10-1.414 1.414L12 16.914l6.707-6.707a1 1 0 000-1.414Z" />
+          </svg>
+
+          <span class="icon-span">Show more</span>
+        </a>
+      </section>
+
+      <hr class="hidden-sections">
+
+      <section class="more hidden-sections">
+        <h2 class="title">
+          <a href="/feed/you" class="icon-container">
+            <div>
+              <span class="icon-span">More From YouTube</span>
+            </div>
+          </a>
+        </h2>
+
+        <a href="/subscriptions" class="icon-container">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+            <path fill="#FF0033"
+              d="M21.58 7.19c-.23-.86-.91-1.54-1.77-1.77C18.25 5 12 5 12 5s-6.25 0-7.81.42c-.86.23-1.54.91-1.77 1.77C2 8.75 2 12 2 12s0 3.25.42 4.81c.23.86.91 1.54 1.77 1.77C5.75 19 12 19 12 19s6.25 0 7.81-.42c.86-.23 1.54-.91 1.77-1.77C22 15.25 22 12 22 12s0-3.25-.42-7.19z" />
+            <polygon fill="#FFFFFF" points="10,15 15,12 10,9" />
+          </svg>
+          <span class="icon-span">Youtube Premium</span>
+        </a>
+
+      </section>
+
+      <hr class="hidden-sections">
+
+      <section class="report hidden-sections">
+        <a href="/subscriptions" class="icon-container">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+            fill="currentColor">
+            <path
+              d="m4 2.999-.146.073A1.55 1.55 0 003 4.454v16.545a1 1 0 102 0v-6.491a7.26 7.26 0 016.248.115l.752.376a8.94 8.94 0 008 0l.145-.073c.524-.262.855-.797.855-1.382V4.458a1.21 1.21 0 00-1.752-1.083 7.26 7.26 0 01-6.496 0L12 2.999a8.94 8.94 0 00-8 0Zm7.105 1.79v-.002l.752.376A9.26 9.26 0 0019 5.641v7.62a6.95 6.95 0 01-6.105-.052l-.752-.376A9.261 9.261 0 005 12.355v-7.62a6.94 6.94 0 016.105.054Z" />
+          </svg>
+
+          <span class="icon-span">Report history</span>
+        </a>
+      </section>
+
+      <hr class="hidden-sections">
+
+      <section class="the-end hidden-sections">
+        <p>This website was made for fun</p>
+        <p>Thanks for visiting <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+            fill="currentColor">
+            <path
+              d="M16.5 3c-1.74 0-3.41.81-4.5 2.09C10.91 3.81 9.24 3 7.5 3 4.42 3 2 5.42 2 8.5c0 3.78 3.4 6.86 8.55 11.54L12 21.35l1.45-1.32C18.6 15.36 22 12.28 22 8.5 22 5.42 19.58 3 16.5 3Zm-4.4 15.55-.1.1-.1-.1C7.14 14.24 4 11.39 4 8.5 4 6.5 5.5 5 7.5 5c1.54 0 3.04.99 3.57 2.36h1.87C13.46 5.99 14.96 5 16.5 5c2 0 3.5 1.5 3.5 3.5 0 2.89-3.14 5.74-7.9 10.05Z" />
+          </svg>
+        </p>
+      </section>
+
+    </div>
+  </nav>
+
+  <main>
+    <div>
+      <div id="dropdown-menu" class="dropdown-content hidden">
+        <div class="menu-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M21 3H3a2 2 0 00-2 2v14a2 2 0 002 2h18a2 2 0 002-2V5a2 2 0 00-2-2ZM3 19V5h18v14H3Zm13-7L9.5 8v8l6.5-4Z" />
+          </svg>
+          <a href="#upload">Upload video</a>
+        </div>
+        <div class="menu-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M18.364 4.224a1 1 0 011.414 0 11 11 0 010 15.557 1 1 0 01-1.414-1.414 9 9 0 000-12.729 1 1 0 010-1.414ZM4.222 4.222a1 1 0 011.414 1.415 9 9 0 000 12.728 1 1 0 11-1.414 1.414 11.002 11.002 0 010-15.557Zm3.181 3.181a1.002 1.002 0 011.415 1.415 4.503 4.503 0 00-.975 4.904c.226.545.558 1.042.975 1.46a1.001 1.001 0 01-1.415 1.414 6.502 6.502 0 010-9.193Zm7.779 0c.39-.39 1.024-.39 1.415 0a6.5 6.5 0 010 9.193 1.001 1.001 0 01-1.415-1.415 4.5 4.5 0 000-6.363 1.001 1.001 0 010-1.415ZM12 10a2 2 0 110 4 2 2 0 010-4Z" />
+          </svg>
+          <a href="#live">Go live</a>
+        </div>
+        <div class="menu-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="m17.232 2.354-9.546 9.547a3 3 0 00-.789 1.394l-.866 3.462-.404 1.617 1.616-.404 3.463-.865a3 3 0 001.394-.79l9.546-9.547a2.5 2.5 0 000-3.536l-.878-.878a2.5 2.5 0 00-3.536 0ZM14.758 2H4a2 2 0 00-2 2v16a2 2 0 002 2h16a2 2 0 002-2V9.242l-2 2V20H4V4h8.758l2-2Zm4.597 1.768.877.878a.5.5 0 010 .708l-.732.732L17.915 4.5l.733-.732a.5.5 0 01.707 0ZM9.1 13.315l7.4-7.4L18.086 7.5l-7.4 7.401c-.129.128-.29.22-.465.264l-1.846.46.462-1.846a1 1 0 01.263-.464Z" />
+          </svg>
+          <a href="#post">Create post</a>
         </div>
       </div>
-    </nav>
-    <main>
+
+
       <div class="video-grid">
         <!--
-        <a class="video-card-link" href="google.com">
-          <div class="video-card">
-          <div class="thumbnail-container">
-            <img class="thumbnail" src="thumbnails/image.png" alt="">
-            <span class="timestamp">8:20</span>
-          </div>
-          <div class="video-details">
-            <div class="flexbox">
-              <div>
-                <img class="channel-pfp" src="resources/profile.png" alt="">
-              </div>
-              <div class="video-info">
-                <p class="title">The Simplest Math Problem No One Can Solve - Collatz Conjecture</p>
-                <div class="name-view-date">
-                  <p class="channel-name">Veritasium</p>
-                  <p class="views-and-date">1M views &middot; 1 day ago</p>
+          <a class="video-card-link" href="google.com">
+            <div class="video-card">
+            <div class="thumbnail-container">
+              <img class="thumbnail" src="thumbnails/image.png" alt="">
+              <span class="timestamp">8:20</span>
+            </div>
+            <div class="video-details">
+              <div class="flexbox">
+                <div>
+                  <img class="channel-pfp" src="resources/profile.png" alt="">
+                </div>
+                <div class="video-info">
+                  <p class="title">The Simplest Math Problem No One Can Solve - Collatz Conjecture</p>
+                  <div class="name-view-date">
+                    <p class="channel-name">Veritasium</p>
+                    <p class="views-and-date">1M views &middot; 1 day ago</p>
+                  </div>
                 </div>
               </div>
-            </div>
-            <div>
-              <span class="material-symbols-outlined video-menu-btn">more_vert</span>
+              <div>
+                <span class="material-symbols-outlined video-menu-btn">more_vert</span>
+              </div>
             </div>
           </div>
-        </div>
-        </a>
-        -->
+          </a>
+          -->
 
       </div>
-    </main>
-  </div>
+    </div>
+  </main>
+
   <script src="js/youtube.js" type="module"></script>
 </body>
 
